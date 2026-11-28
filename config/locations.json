@@ -1,0 +1,39 @@
+{
+  "travel_y": 200,
+  "pick_y": 82,
+  "stations": {
+    "source1": {
+      "x": 55
+    },
+    "source2": {
+      "x": 158
+    },
+    "process1": {
+      "x": 450
+    },
+    "process2": {
+      "x": 650
+    },
+    "sink": {
+      "x": 945
+    }
+  },
+  "modbus": {
+    "host": "127.0.0.1",
+    "crane_set_x": 1,
+    "crane_set_y": 2,
+    "crane_vacuum": 3,
+    "crane_pos_x": 15,
+    "crane_pos_y": 16,
+    "source1_sensor": 17,
+    "source2_sensor": 18,
+    "source1_generate": 6,
+    "source2_generate": 7,
+    "p1_run": 4,
+    "p1_running": 19,
+    "p1_sensor": 21,
+    "p2_run": 5,
+    "p2_running": 20,
+    "p2_sensor": 22
+  }
+}

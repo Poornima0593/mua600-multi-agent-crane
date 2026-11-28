@@ -1,0 +1,4 @@
+pymodbus>=3.0
+groq
+google-genai
+python-dotenv
